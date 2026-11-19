@@ -111,7 +111,7 @@ the win through it.
   - **STALE** when an entry stops being needed.
 
   Causes include `INT32-WRAP` (JS wraps Int to 32 bits), `REM-ZERO`,
-  `ASTRAL` (UTF-16 code units against code points), `NEGZERO` and `STACK`.
+  `ASTRAL` (UTF-16 code units against code points) and `STACK`.
   The cause is a field, so no rule may depend on a test's name. Before X3
   the ledger was a bare list of names that passed whatever they printed.
   That is the hole X3 closed; don't reintroduce it.
